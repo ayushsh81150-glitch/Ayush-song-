@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush'song</title>
+    <link rel="stylesheet" href="style.css" ?>
+    <script src="script.js"></script>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f0c39, #302b63, #24243e);
+            font-family: 'segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            overflow: hidden;
+
+}
+ .intro-container{
+    text-align: center;
+    animation: fadein 2s ease-out;
+}
+   .glow{
+    font-size: 3.5rem;
+    color: #ff4081;
+    text-shadow: 0 0 1px #ff4081, 0 0 5px #ff4081, 0 0 5px #ff4081;
+    margin-bottom: 10px;
+   }
+    .tagline{
+         font-size: 1.5rem;
+         color: #ffffff;
+         margin-bottom: 30px;
+    }
+    .button{
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        background-color: #00e676;
+        color: #000;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        box-shadow: 0 0 15ox#00e676, 0 0 30px#00e676;
+        transition: all 0.3s ease-in-out;
+    }
+    button:hover{
+         background-color: #00c853;
+         box-shadow: 0 0 25px #00ff80;
+    }
+    @keyframes fadein {
+        0%{
+            opacity: 0;
+            transform: translateY(-50px);
+        }
+        100%{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    </style>
+    <div class="intro-container">
+    <h1 class="glow">🎧 AYUSH SHARMA </h1>
+    <p class="tagline">the best Begins Here  🔥</p>
+    <button onclick="GoToVCV()">🎞 watch VCV shorts</button>
+    </div>
+     <script>
+        function GoToVCV(){
+             ("🎧 Ayush sharma ka song chalu hoane wala hai!");
+            window.open("vcv.html","_blank");        
+        }
+     </script>
+     </script>
+</body>
+</html>
